@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sumon-infinity.github.io/Gorgeous-International-BD/dist/sitemap.xml
